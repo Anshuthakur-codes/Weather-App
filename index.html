@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your weather</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- ================= HOME PAGE ================= -->
+
+    <section id="homePage">
+
+        <div class="homeCard">
+
+            <img src="images/weatherhomepage - Copy.png" class="homeImage">
+
+            <h1>Your Weather</h1>
+
+            <p>
+                Check real-time weather conditions
+                anywhere in the world.
+            </p>
+
+            <button id="startBtn">
+
+                <i class="fa-solid fa-play"></i>
+
+                Start
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= WEATHER PAGE ================= -->
+
+    <section id="weatherPage">
+
+        <div class="weatherCard">
+
+            <!-- Header -->
+
+            <div class="header">
+
+                <h2>Weather App</h2>
+
+             <button id="themeBtn">
+    <i class="fa-solid fa-moon"></i>
+</button>
+            </div>
+
+            <div id="loader" class="loader"></div>
+
+
+            <!-- Search -->
+
+           <div class="searchBox">
+
+    <input
+        type="text"
+        id="cityInput"
+        placeholder="Enter city name">
+
+    <button id="searchBtn">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+
+    <button id="locationBtn">
+        <i class="fa-solid fa-location-dot"></i>
+    </button>
+
+</div>
+
+            <!-- Weather -->
+
+            <div class="weatherInfo">
+
+                <img
+                    src="images/clear.png"
+                    id="weatherIcon">
+
+                <h1 id="temperature">
+
+                    --°C
+
+                </h1>
+
+              <h2 id="cityName">
+    Search a City
+</h2>
+
+<p id="dateTime"></p>
+
+
+                <p id="weatherStatus">
+
+                    --
+
+                </p>
+
+            </div>
+
+
+
+            <!-- Details -->
+
+            <div class="details">
+
+                <div class="detailBox">
+
+                    <i class="fa-solid fa-droplet"></i>
+
+                    <div>
+
+                        <h3 id="humidity">
+
+                            --%
+
+                        </h3>
+
+                        <p>Humidity</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detailBox">
+
+                    <i class="fa-solid fa-wind"></i>
+
+                    <div>
+
+                        <h3 id="wind">
+
+                            -- km/h
+
+                        </h3>
+
+                        <p>Wind</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detailBox">
+
+                    <i class="fa-solid fa-gauge-high"></i>
+
+                    <div>
+
+                        <h3 id="pressure">
+
+                            ----
+
+                        </h3>
+
+                        <p>Pressure</p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="detailBox">
+
+                    <i class="fa-solid fa-eye"></i>
+
+                    <div>
+
+                        <h3 id="visibility">
+
+                            ----
+
+                        </h3>
+
+                        <p>Visibility</p>
+
+                    </div>
+                    
+
+                </div>
+                <div class="detailBox">
+    <i class="fa-solid fa-temperature-half"></i>
+
+    <div>
+        <h3 id="feelsLike">--°C</h3>
+        <p>Feels Like</p>
+    </div>
+
+</div>
+<div class="detailBox">
+
+    <i class="fa-solid fa-sun"></i>
+
+    <div>
+
+        <h3 id="sunrise">--:--</h3>
+
+        <p>Sunrise</p>
+
+    </div>
+
+</div>
+
+<div class="detailBox">
+
+    <i class="fa-solid fa-moon"></i>
+
+    <div>
+
+        <h3 id="sunset">--:--</h3>
+
+        <p>Sunset</p>
+
+    </div>
+
+</div>
+
+ <button id="backBtn">
+
+                <i class="fa-solid fa-arrow-left"></i>
+
+                Back
+
+            </button>
+
+        </div>
+        <footer class="footer">
+    <p>Made with ❤️ by Anshu</p>
+</footer>
+      
+
+    </div>
+
+    </section>
+
+
+
+    <!-- ================= ERROR PAGE ================= -->
+
+    <section id="errorPage">
+
+        <div class="errorCard">
+
+            <img src="images/404.png">
+
+            <h1>404</h1>
+
+            <h2>City Not Found</h2>
+
+            <p>
+
+                Please enter a valid city name.
+
+            </p>
+
+            <button id="tryAgain">
+
+                Try Again
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
