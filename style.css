@@ -21,12 +21,12 @@ body{
     min-height:100vh;
     display:flex;
     justify-content:center;
-    align-items:center;
-    background:linear-gradient(135deg,#4F46E5,#7C3AED,#9333EA);
+    align-items:flex-start;
+    padding:20px;
     overflow-x:hidden;
     overflow-y:auto;
+    background:linear-gradient(135deg,#4F46E5,#7C3AED,#9333EA);
     transition:.4s;
-    padding:20px;
 }
 /*========================================
             PAGES
@@ -131,9 +131,10 @@ button:hover{
 ========================================*/
 
 .weatherCard{
-   width:min(92vw,520px);
-    padding:18px;
+      width:100%;
+    max-width:520px;
     margin:20px auto;
+    padding:20px;
     border-radius:24px;
     background:rgba(255,255,255,.15);
     backdrop-filter:blur(20px);
@@ -164,29 +165,31 @@ button:hover{
 
 .searchBox{
     display:flex;
+    align-items:center;
     gap:10px;
-    margin-bottom:20px;
+    width:100%;
 }
-
 .searchBox input{
     flex:1;
+    min-width:0;
     height:50px;
+    padding:0 20px;
     border:none;
-    outline:none;
-    border-radius:30px;
-    padding:0 18px;
-    font-size:15px;
+    border-radius:50px;
+    font-size:16px;
 }
 
 .searchBox button{
     width:50px;
     height:50px;
+    border:none;
     border-radius:50%;
-    background:white;
-    color:#5B21B6;
-    font-size:18px;
+    flex-shrink:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    cursor:pointer;
 }
-
 .searchBox button:hover{
     transform:scale(1.08);
 }
@@ -555,91 +558,25 @@ body.light #searchBtn{
         RESPONSIVE DESIGN
 ========================================*/
 
-@media(max-width:992px){
-
-.weatherCard{
-
-    max-width:420px;
-
-}
-
-}
-
-@media(max-width:768px){
-
-.homeCard,
-.weatherCard,
-.errorCard{
-
-    width:94%;
-    max-width:370px;
-
-    padding:18px;
-
-}
-
-#temperature{
-
-    font-size:42px;
-
-}
-
-#cityName{
-
-    font-size:24px;
-
-}
-
-#weatherIcon{
-
-    width:70px;
-
-}
-
-.details{
-
-    gap:10px;
-
-}
-
-.detailBox{
-
-    padding:10px;
-
-}
-
-.detailBox h3{
-
-    font-size:15px;
-
-}
-
-.detailBox p{
-
-    font-size:11px;
-
-}
-
-}
-
-@media(max-width:480px){
+@media (max-width:768px){
 
 body{
-    padding:10px;
-    align-items:flex-start;
+    padding:12px;
+    overflow-x:hidden;
+    overflow-y:auto;
 }
 
-.weatherCard,
 .homeCard,
+.weatherCard,
 .errorCard{
-    width:100%;
+    width:95%;
     max-width:360px;
-    padding:16px;
-    margin:15px auto;
+    margin:20px auto;
+    padding:18px;
 }
 
 .header h2{
-    font-size:30px;
+    font-size:28px;
 }
 
 .searchBox{
@@ -647,6 +584,8 @@ body{
 }
 
 .searchBox input{
+    flex:1;
+    min-width:0;
     height:46px;
     font-size:15px;
 }
@@ -658,7 +597,7 @@ body{
 }
 
 #weatherIcon{
-    width:65px;
+    width:70px;
 }
 
 #temperature{
@@ -674,13 +613,21 @@ body{
 }
 
 .details{
-    grid-template-columns:1fr;
+    grid-template-columns:repeat(2,1fr);
     gap:10px;
 }
 
 .detailBox{
-    min-height:70px;
     padding:12px;
+    min-height:70px;
+}
+
+.detailBox h3{
+    font-size:14px;
+}
+
+.detailBox p{
+    font-size:11px;
 }
 
 .footer{
@@ -688,7 +635,6 @@ body{
 }
 
 }
-
 /*========================================
             SMOOTH EFFECT
 ========================================*/
@@ -735,4 +681,30 @@ button:hover{
 #tryAgainBtn:hover{
     transform:scale(1.03);
     box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+@media (max-width:480px){
+
+.searchBox{
+    gap:6px;
+}
+
+.searchBox input{
+    height:46px;
+    font-size:15px;
+}
+
+.searchBox button{
+    width:46px;
+    height:46px;
+}
+
+.weatherCard{
+    width:95%;
+    max-width:340px;
+}
+
+.details{
+    grid-template-columns:1fr;
+}
+
 }
