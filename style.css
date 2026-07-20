@@ -1,14 +1,11 @@
-/* ===========================
+/*========================================
         GOOGLE FONT
-=========================== */
-
+========================================*/
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-
-/* ===========================
-        RESET
-=========================== */
-
+/*========================================
+            RESET
+========================================*/
 *{
     margin:0;
     padding:0;
@@ -21,614 +18,430 @@ html{
 }
 
 body{
-
     min-height:100vh;
-
     display:flex;
     justify-content:center;
     align-items:center;
-
-    background:linear-gradient(
-        135deg,
-        #4F46E5,
-        #7C3AED,
-        #9333EA
-    );
-
+    background:linear-gradient(135deg,#4F46E5,#7C3AED,#9333EA);
     overflow:hidden;
+    transition:.4s;
 }
 
-
-/* ===========================
-        COMMON PAGES
-=========================== */
-
+/*========================================
+            PAGES
+========================================*/
 #homePage,
 #weatherPage,
 #errorPage{
-
     width:100%;
-    height:100vh;
-
+    min-height:100vh;
     display:flex;
     justify-content:center;
     align-items:center;
-
 }
 
 #weatherPage,
 #errorPage{
-
     display:none;
-
 }
 
-
-/* ===========================
+/*========================================
         HOME CARD
-=========================== */
-
+========================================*/
 .homeCard{
-
-    width:420px;
-
-    padding:45px;
-
-    border-radius:25px;
-
+    width:90%;
+    max-width:420px;
+    padding:30px;
+    border-radius:24px;
     background:rgba(255,255,255,.15);
-
-    backdrop-filter:blur(18px);
-
-    box-shadow:
-    0 15px 35px rgba(0,0,0,.25);
-
+    backdrop-filter:blur(20px);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
     text-align:center;
-
-    color:white;
-
-    animation:fadeIn 1s ease;
-
+    color:#fff;
+    animation:fadeUp .8s ease;
 }
-
 
 .homeImage{
-
-    width:230px;
-
+    width:180px;
+    margin:auto;
+    display:block;
     margin-bottom:20px;
-
 }
-
 
 .homeCard h1{
-
-    font-size:38px;
-
-    margin-bottom:15px;
-
+    font-size:34px;
+    margin-bottom:12px;
 }
-
 
 .homeCard p{
-
-    font-size:16px;
-
-    line-height:1.8;
-
-    color:#ededed;
-
-    margin-bottom:30px;
-
+    font-size:15px;
+    line-height:1.7;
+    color:#eee;
+    margin-bottom:25px;
 }
 
-
-/* ===========================
-        BUTTON
-=========================== */
-
+/*========================================
+            BUTTONS
+========================================*/
 button{
-
     border:none;
-
-    outline:none;
-
     cursor:pointer;
-
-    transition:.35s;
-
+    transition:.3s;
 }
 
+button:hover{
+    transform:translateY(-3px);
+}
 
 #startBtn{
-
-    padding:15px 45px;
-
+    padding:14px 40px;
     border-radius:40px;
-
-    background:white;
-
+    background:#fff;
     color:#5B21B6;
-
-    font-size:17px;
-
+    font-size:16px;
     font-weight:600;
-
 }
 
-
-#startBtn:hover{
-
-    transform:translateY(-4px);
-
-    box-shadow:0 10px 25px rgba(0,0,0,.2);
-
+#themeBtn,
+#locationBtn{
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#fff;
+    color:#5B21B6;
+    font-size:18px;
 }
-/* ===========================
-      WEATHER CARD
-=========================== */
+
+/*========================================
+        ANIMATION
+========================================*/
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/*========================================
+        WEATHER CARD
+========================================*/
 
 .weatherCard{
-
-    width:600px;
-
-    padding:35px;
-
-    border-radius:25px;
-
+    width:90%;
+    max-width:390px;
+    padding:15px;
+    border-radius:24px;
     background:rgba(255,255,255,.15);
-
-    backdrop-filter:blur(18px);
-
-    box-shadow:0 15px 35px rgba(0,0,0,.25);
-
+    backdrop-filter:blur(20px);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
     color:white;
-
-    animation:fadeIn 1s ease;
-
+    animation:fadeUp .8s ease;
 }
 
-
-/* ===========================
-        HEADER
-=========================== */
+/*========================================
+            HEADER
+========================================*/
 
 .header{
-
     display:flex;
-
     justify-content:space-between;
-
     align-items:center;
-
-    margin-bottom:25px;
-
+    margin-bottom:20px;
 }
 
 .header h2{
-
     font-size:28px;
-
     font-weight:600;
 }
 
-
-#themeBtn{
-
-  width:45px;
-
-    height:45px;
-
-    border-radius:50%;
-
-    background:white;
-
-    color:#5B21B6;
-
-    font-size:18px;
-
-}
-
-/* ===========================
-        SEARCH BOX
-=========================== */
+/*========================================
+          SEARCH BOX
+========================================*/
 
 .searchBox{
-
     display:flex;
-
-    gap:12px;
-
-    margin-bottom:30px;
-
+    gap:10px;
+    margin-bottom:20px;
 }
 
 .searchBox input{
-
     flex:1;
-
-    height:55px;
-
+    height:50px;
     border:none;
-
     outline:none;
-
-    border-radius:35px;
-
-    padding:0 20px;
-
-    font-size:16px;
-
+    border-radius:30px;
+    padding:0 18px;
+    font-size:15px;
 }
 
 .searchBox button{
-
-    width:55px;
-
-    height:55px;
-
+    width:50px;
+    height:50px;
     border-radius:50%;
+    background:white;
+    color:#5B21B6;
+    font-size:18px;
+}
+
+.searchBox button:hover{
+    transform:scale(1.08);
+}
+
+/*========================================
+        WEATHER INFO
+========================================*/
+
+.weatherInfo{
+    text-align:center;
+}
+
+#weatherIcon{
+    width:60px;
+    margin:10px auto;
+    display:block;
+}
+
+#temperature{
+    font-size:42px;
+    font-weight:700;
+    margin-top:5px;
+}
+
+#cityName{
+    font-size:28px;
+    margin-top:8px;
+}
+
+#weatherStatus{
+    font-size:16px;
+    color:#f1f1f1;
+    margin-top:6px;
+}
+/*========================================
+            DETAILS
+========================================*/
+
+.details{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:8px;
+    margin-top:12px;
+}
+
+.detailBox{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px;
+    background:rgba(255,255,255,.10);
+    border-radius:16px;
+    backdrop-filter:blur(10px);
+    transition:.3s;
+}
+
+.detailBox:hover{
+    transform:translateY(-4px);
+    background:rgba(255,255,255,.18);
+}
+
+.detailBox i{
+    font-size:22px;
+    color:#FFD54F;
+}
+
+.detailBox h3{
+    font-size:17px;
+    font-weight:600;
+}
+
+.detailBox p{
+    font-size:12px;
+    color:#f1f1f1;
+}
+
+/*========================================
+            BACK BUTTON
+========================================*/
+
+#backBtn{
+
+    width:100%;
+    margin-top:20px;
+
+    padding:13px;
+
+    border:none;
+
+    border-radius:30px;
 
     background:white;
 
     color:#5B21B6;
 
-    font-size:18px;
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
 
 }
 
-.searchBox button:hover{
+#backBtn:hover{
 
-    transform:scale(1.08);
+    transform:translateY(-3px);
 
-}
-
-
-/* ===========================
-      WEATHER INFO
-=========================== */
-
-.weatherInfo{
-
-    text-align:center;
+    background:#ececec;
 
 }
 
-#weatherIcon{
+/*========================================
+            LOADER
+========================================*/
 
-    width:140px;
+.loader{
 
-    margin:10px 0;
+    width:45px;
 
-}
+    height:45px;
 
-#temperature{
+    border:5px solid rgba(255,255,255,.3);
 
-    font-size:68px;
+    border-top:5px solid white;
 
-    font-weight:700;
+    border-radius:50%;
 
-    margin-top:5px;
+    margin:20px auto;
 
-}
+    display:none;
 
-#cityName{
-
-    font-size:32px;
-
-    margin-top:10px;
+    animation:spin 1s linear infinite;
 
 }
 
-#weatherStatus{
+@keyframes spin{
 
-    font-size:18px;
+    100%{
 
-    margin-top:8px;
-
-    color:#f0f0f0;
-
-}
-/* ===========================
-      WEATHER DETAILS
-=========================== */
-
-.details{
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:18px;
-
-    margin-top:35px;
-
-}
-
-.detailBox{
-
-    display:flex;
-
-    align-items:center;
-
-    gap:12px;
-
-    padding:15px;
-
-    border-radius:20px;
-
-    background:rgba(255,255,255,.15);
-
-    backdrop-filter:blur(15px);
-
-    border:1px solid rgba(255,255,255,.18);
-
-    box-shadow:0 8px 20px rgba(0,0,0,.15);
-
-    transition:.3s ease;
-
-}
-
-.detailBox:hover{
-
-    transform:translateY(-6px) scale(1.02);
-
-    background:rgba(255,255,255,.25);
-
-    box-shadow:0 15px 30px rgba(0,0,0,.25);
-
-}
-
-.detailBox i{
-
-    font-size:30px;
-
-    color:#FFD54F;
-
-    min-width:35px;
-
-    text-align:center;
-
-}
-
-.detailBox h3{
-
-    font-size:20px;
-
-    font-weight:700;
-
-}
-
-.detailBox p{
-
-    font-size:14px;
-
-    color:#f5f5f5;
-
-    margin-top:4px;
-
-    letter-spacing:.5px;
-
-}
-
-/* ===========================
-        FADE ANIMATION
-=========================== */
-
-@keyframes fadeIn{
-
-    from{
-
-        opacity:0;
-        transform:translateY(25px);
-
-    }
-
-    to{
-
-        opacity:1;
-        transform:translateY(0);
+        transform:rotate(360deg);
 
     }
 
 }
-/* ===========================
-        ERROR PAGE
-=========================== */
 
-.errorCard{
+/*========================================
+            FOOTER
+========================================*/
 
-    width:420px;
-
-    padding:40px;
+.footer{
 
     text-align:center;
 
-    border-radius:25px;
-
-    background:rgba(255,255,255,.15);
-
-    backdrop-filter:blur(18px);
-
-    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    margin-top:18px;
 
     color:white;
 
-    animation:fadeIn .8s ease;
+    font-size:14px;
+
+}
+
+.footer p{
+
+    opacity:.9;
+
+}
+/*========================================
+            ERROR CARD
+========================================*/
+
+.errorCard{
+
+    width:90%;
+    max-width:380px;
+    padding:30px;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+
+    text-align:center;
+
+    color:white;
+
+    animation:fadeUp .8s ease;
 
 }
 
 .errorCard img{
 
-    width:220px;
-
-    margin-bottom:20px;
+    width:170px;
+    display:block;
+    margin:0 auto 20px;
 
 }
 
 .errorCard h1{
 
-    font-size:70px;
-
+    font-size:52px;
+    color:#FF5252;
     margin-bottom:10px;
 
 }
 
 .errorCard h2{
 
+    font-size:28px;
     margin-bottom:12px;
 
 }
 
 .errorCard p{
 
-    color:#ededed;
-
-    margin-bottom:25px;
-
-    line-height:1.7;
+    color:#F1F5F9;
+    font-size:15px;
+    line-height:1.6;
+    margin-bottom:20px;
 
 }
 
-#tryAgain{
+#tryagain{
 
-    padding:14px 40px;
+    width:100%;
+    padding:13px;
 
-    border-radius:40px;
+    border:none;
+    border-radius:30px;
 
     background:white;
 
     color:#5B21B6;
 
-    font-size:17px;
-
+    font-size:15px;
     font-weight:600;
 
-}
-
-#tryAgain:hover{
-
-    transform:translateY(-4px);
-
-    box-shadow:0 10px 25px rgba(0,0,0,.25);
-
-}
-
-
-/* ===========================
-        INPUT EFFECT
-=========================== */
-
-input{
+    cursor:pointer;
 
     transition:.3s;
 
 }
 
-input:focus{
+#tryagain:hover{
 
-    box-shadow:0 0 15px rgba(255,255,255,.4);
+    transform:translateY(-3px);
 
-}
-
-
-/* ===========================
-        BUTTON EFFECT
-=========================== */
-
-button{
-
-    transition:.3s;
+    background:#ececec;
 
 }
-
-button:hover{
-
-    opacity:.95;
-
-}
-
-
-/* ===========================
-      RESPONSIVE DESIGN
-=========================== */
-
-@media(max-width:768px){
-
-    .homeCard,
-    .weatherCard,
-    .errorCard{
-
-        width:92%;
-
-        padding:25px;
-
-    }
-
-    .homeImage{
-
-        width:180px;
-
-    }
-
-    #weatherIcon{
-
-        width:120px;
-
-    }
-
-    #temperature{
-
-        font-size:52px;
-
-    }
-
-    #cityName{
-
-        font-size:26px;
-
-    }
-
-    .details{
-
-        grid-template-columns:1fr;
-
-    }
-
-    .header h2{
-
-        font-size:22px;
-
-    }
-
-}
-
-@media(max-width:480px){
-
-    .searchBox{
-
-        flex-direction:column;
-
-    }
-
-    .searchBox input{
-
-        width:100%;
-
-    }
-
-    .searchBox button{
-
-        width:100%;
-
-        border-radius:35px;
-
-    }
-
-}
-/* ===========================
-        DARK MODE
-=========================== */
+/*========================================
+            DARK THEME
+========================================*/
 
 body.dark{
 
@@ -647,14 +460,17 @@ body.dark .errorCard{
 
     background:rgba(15,23,42,.65);
 
-    color:white;
+}
+
+body.dark .detailBox{
+
+    background:rgba(255,255,255,.08);
 
 }
 
 body.dark input{
 
-    background:#1E293B;
-
+    background:#1e293b;
     color:white;
 
 }
@@ -665,139 +481,266 @@ body.dark input::placeholder{
 
 }
 
-body.dark button{
+/*========================================
+            LIGHT THEME
+========================================*/
 
-    transition:.3s;
+body.light{
+
+    background:linear-gradient(
+        135deg,
+        #EEF2FF,
+        #FFFFFF,
+        #E0F2FE
+    );
 
 }
-#locationBtn{
 
-    width:55px;
-    height:55px;
-
-    border:none;
-    border-radius:50%;
+body.light .homeCard,
+body.light .weatherCard,
+body.light .errorCard{
 
     background:white;
 
-    color:#5B21B6;
+    color:#222;
 
-    font-size:20px;
+}
 
-    cursor:pointer;
+body.light .detailBox{
+
+    background:#F3F4F6;
+
+}
+
+body.light p,
+body.light h1,
+body.light h2,
+body.light h3{
+
+    color:#222;
+
+}
+
+body.light #weatherStatus{
+
+    color:#555;
+
+}
+
+body.light input{
+
+    background:#F5F5F5;
+    color:#222;
+
+}
+
+body.light #startBtn,
+body.light #backBtn{
+
+    background:#5B21B6;
+
+    color:white;
+
+}
+
+body.light #themeBtn,
+body.light #locationBtn,
+body.light #searchBtn{
+
+    background:#5B21B6;
+
+    color:white;
+
+}
+
+/*========================================
+        RESPONSIVE DESIGN
+========================================*/
+
+@media(max-width:992px){
+
+.weatherCard{
+
+    max-width:420px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.homeCard,
+.weatherCard,
+.errorCard{
+
+    width:94%;
+    max-width:370px;
+
+    padding:18px;
+
+}
+
+#temperature{
+
+    font-size:42px;
+
+}
+
+#cityName{
+
+    font-size:24px;
+
+}
+
+#weatherIcon{
+
+    width:70px;
+
+}
+
+.details{
+
+    gap:10px;
+
+}
+
+.detailBox{
+
+    padding:10px;
+
+}
+
+.detailBox h3{
+
+    font-size:15px;
+
+}
+
+.detailBox p{
+
+    font-size:11px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+body{
+
+    padding:15px;
+
+}
+
+.homeCard,
+.weatherCard,
+.errorCard{
+
+    width:100%;
+
+    max-width:340px;
+
+    padding:16px;
+
+}
+
+.searchBox{
+
+    gap:8px;
+
+}
+
+.searchBox input{
+
+    height:45px;
+
+}
+
+.searchBox button,
+#locationBtn,
+#themeBtn{
+
+    width:45px;
+    height:45px;
+
+}
+
+#temperature{
+
+    font-size:38px;
+
+}
+
+#cityName{
+
+    font-size:22px;
+
+}
+
+.details{
+
+    grid-template-columns:1fr;
+
+}
+
+.detailBox{
+
+    padding:10px;
+
+}
+
+#backBtn{
+
+    padding:11px;
+
+}
+
+}
+
+/*========================================
+            SMOOTH EFFECT
+========================================*/
+
+.weatherCard,
+.homeCard,
+.errorCard{
+
+    transition:.4s;
+
+}
+
+button{
 
     transition:.3s;
 
 }
 
-#locationBtn:hover{
+input{
 
-    transform:scale(1.08);
-
-}
-/* ===========================
-   LOADER
-=========================== */
-
-.loader{
-
-    width:60px;
-    height:60px;
-
-    border:6px solid rgba(255,255,255,.3);
-
-    border-top:6px solid white;
-
-    border-radius:50%;
-
-    animation:spin 1s linear infinite;
-
-    display:none;
-
-    margin:30px auto;
+    transition:.3s;
 
 }
 
-@keyframes spin{
+button:hover{
 
-    from{
-        transform:rotate(0deg);
-    }
-
-    to{
-        transform:rotate(360deg);
-    }
+    transform:translateY(-2px);
 
 }
-@media (max-width: 768px){
-
-    .details{
-
-        grid-template-columns: repeat(2, 1fr);
-
-    }
-
-}
-
-@media (max-width: 500px){
-
-    .details{
-
-        grid-template-columns: 1fr;
-
-    }
-
-}
-@keyframes floatIn{
-    from{
-        opacity:0;
-        transform:translateY(20px);
-    }
-    to{
-        opacity:1;
-        transform:translateY(0);
-    }
-}
-
-.weatherCard{
-    animation:floatIn .8s ease;
-}
-.footer{
-    text-align:center;
-    margin-top:25px;
-    padding:15px 0;
-    color:rgba(255,255,255,0.9);
-    font-size:15px;
-    letter-spacing:1px;
-}
-/* Light Theme */
-
-body.light{
-    background:#f4f7fb;
-    color:#222;
-}
-
-body.light .weatherCard{
+#tryAgainBtn{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:999px;
     background:#ffffff;
-    color:#222;
+    color:#111827;
+    font-size:16px;
+    font-weight:700;
+    cursor:pointer;
+    transition:all .3s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.18);
 }
 
-body.light .detailBox{
-    background:#f1f5f9;
-    color:#222;
-    border:1px solid #ddd;
-}
-
-body.light .detailBox p{
-    color:#555;
-}
-
-body.light input{
-    background:#fff;
-    color:#222;
-    border:1px solid #ccc;
-}
-
-body.light .footer{
-    color:#444;
+#tryAgainBtn:hover{
+    transform:scale(1.03);
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
 }

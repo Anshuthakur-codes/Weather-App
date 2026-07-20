@@ -19,7 +19,7 @@ const errorPage = document.getElementById("errorPage");
 
 const startBtn = document.getElementById("startBtn");
 const backBtn = document.getElementById("backBtn");
-const tryAgain = document.getElementById("tryAgain");
+const tryAgain = document.getElementById("tryAgainBtn");
 
 const searchBtn = document.getElementById("searchBtn");
 const cityInput = document.getElementById("cityInput");
@@ -70,6 +70,11 @@ tryAgain.addEventListener("click", () => {
 
     errorPage.style.display = "none";
     weatherPage.style.display = "flex";
+
+    loader.style.display = "none";
+
+    cityInput.value = "";
+    cityInput.focus();
 
 });
 // ================================
